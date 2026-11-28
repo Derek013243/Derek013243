@@ -19,15 +19,17 @@ Atualmente, estou aprimorando minhas habilidades e desenvolvendo projetos pessoa
 
 **Desenvolvimento**
 
-
-\
+HTML
+CSS
+JavaScript
+C
 
 
 **Ferramentas**
 
-
-\
-
+Git
+GitHub
+Figma
 
 ---
 
